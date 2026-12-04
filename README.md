@@ -24,13 +24,22 @@
 - Problem Solving
 - Git & GitHub
 
-### Featured Project
+### Featured Work
 
 **[Client Management System](https://github.com/Veloceon1/ClientManagement)**
 
-A C++ console application featuring client record management, file handling, and account transactions.
+A C++ console application featuring client record management, file handling, input validation, and account transactions.
 
 [![Windows Build](https://github.com/Veloceon1/ClientManagement/actions/workflows/windows-build.yml/badge.svg)](https://github.com/Veloceon1/ClientManagement/actions/workflows/windows-build.yml)
+
+**[Reusable C++ Utility Headers](https://github.com/Veloceon1/ClientManagement/tree/main/include)**
+
+A small header-only utility library containing:
+- `clsString` — string manipulation and analysis.
+- `clsDate` — date validation, formatting, calendar operations, and date arithmetic.
+- `clsPeriod` — date-range calculations and overlap detection.
+
+[Library documentation and usage examples](https://github.com/Veloceon1/ClientManagement/blob/main/include/README.md)
 
 ### Current Direction
 
