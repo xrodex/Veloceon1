@@ -24,6 +24,14 @@
 - Problem Solving
 - Git & GitHub
 
+### Featured Project
+
+**[Client Management System](https://github.com/Veloceon1/ClientManagement)**
+
+A C++ console application featuring client record management, file handling, and account transactions.
+
+[![Windows Build](https://github.com/Veloceon1/ClientManagement/actions/workflows/windows-build.yml/badge.svg)](https://github.com/Veloceon1/ClientManagement/actions/workflows/windows-build.yml)
+
 ### Current Direction
 
 Building a solid foundation in software engineering and progressing toward backend development.
