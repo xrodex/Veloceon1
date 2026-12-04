@@ -1,16 +1,35 @@
-## Hi there 👋
+<h1 align="center">Mahmoud EL-Sherif</h1>
 
-<!--
-**Veloceon1/Veloceon1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Software Engineering Student | C++ Developer</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Building strong computer science fundamentals and developing practical software projects.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About Me
+
+- Focused on C++ and Object-Oriented Programming.
+- Studying Data Structures and Algorithms.
+- Developing problem-solving skills through practical projects.
+- Interested in Backend Software Engineering.
+
+### Technical Focus
+
+- C++
+- Object-Oriented Programming (OOP)
+- Data Structures
+- Algorithms
+- Problem Solving
+- Git & GitHub
+
+### Current Direction
+
+Building a solid foundation in software engineering and progressing toward backend development.
+
+---
+
+<p align="center">
+  <strong>VELOCEON</strong>
+</p>
