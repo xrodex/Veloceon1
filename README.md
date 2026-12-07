@@ -60,4 +60,12 @@ A console-based banking application in C++ that started as a single procedural f
 
 ## 📫 Connect
 
-- LinkedIn: [replace-with-your-profile-link](https://www.linkedin.com/in/mahmoudelsherif-dev/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/mahmoudelsherif-dev/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" height="40">
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/xrodex">
+    <img src="https://cdn.simpleicons.org/github/8B949E" alt="GitHub" width="40" height="40">
+  </a>
+</p>
