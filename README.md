@@ -1,26 +1,26 @@
 <h1 align="center">Hi, I'm Mahmoud EL-Sherif 👋</h1>
 
 <p align="center">
-  <b>Software Engineering Student | C++ | Backend Development</b>
+  <b>Software Engineering Student · C++ · Backend</b>
 </p>
 
 <p align="center">
-  I build practical C++ applications with an emphasis on problem solving, object-oriented programming, and maintainable implementation.
+  <i>I started with a single C++ file that did everything.<br>
+  Now I have a 36-class banking system, and I'm still refactoring it.</i>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white" alt="Visual Studio">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
 </p>
 
 ---
 
 ## 🚀 Featured Project: [Banking System](https://github.com/xrodex/Bank-Management-System-CPP)
 
-A console-based banking application in C++ that started as a single procedural file and grew into a layered object-oriented system:
-**36 classes** organized into `Lib`, `Core`, `UI` and `Currency Exchange` modules, with one unified console design across every screen.
+A console-based banking application in C++ with **36 classes** across `Lib`, `Core`, `UI` and `Currency Exchange` modules, and one unified console design across every screen.
 
 <p align="center">
   <a href="https://github.com/xrodex/Bank-Management-System-CPP">
@@ -28,14 +28,33 @@ A console-based banking application in C++ that started as a single procedural f
   </a>
 </p>
 
-| Area | What it includes |
+### 📈 How it evolved
+
+```
+v1  Single procedural file
+ ↓  split into functions
+v2  Classes for Client / User
+ ↓  separated logic from UI
+v3  Layered architecture (Lib → Core → UI)
+ ↓  added Currency Exchange + ATM modules
+v4  Permissions, logs, PIN lock, daily limits
+```
+
+### ✨ What it does
+
+| Area | Highlights |
 |---|---|
-| **Clients** | Add, list, update, delete and find client accounts |
-| **Transactions** | Deposit, withdraw, total balances, transfers between accounts with a Transfer Log |
-| **Users & access** | User administration, bitmask-based permissions, Login Register, limited login attempts |
-| **ATM** | Quick and normal withdrawal, deposit, balance, **Mini Statement**, **PIN lock after 3 attempts**, **daily withdrawal limit** |
-| **Currency Exchange** | Currency list, search by code or country, rate updates, currency calculator |
-| **Engineering** | Inheritance and static classes, template-based input validation, file-based storage, layered folder structure |
+| **Clients** | Add, list, update, delete, find |
+| **Transactions** | Deposit, withdraw, transfers with a Transfer Log |
+| **Users & access** | Bitmask permissions, Login Register, limited login attempts |
+| **ATM** | Mini Statement, PIN lock after 3 attempts, daily withdrawal limit |
+| **Currency Exchange** | Search by code/country, rate updates, calculator |
+
+### 🧠 Design decisions
+
+- **Why bitmask permissions?** One integer stores all of a user's access rights, and checking a permission is a single bitwise operation. It's compact, fast, and easy to extend.
+- **Why layers?** The UI never touches files directly. Changing the storage later (file → database) only affects the Core layer.
+- **Why template-based input validation?** One reusable validator for int, double and string instead of copy-pasted checks on every screen.
 
 👉 [View the project](https://github.com/xrodex/Bank-Management-System-CPP)
 
@@ -43,29 +62,34 @@ A console-based banking application in C++ that started as a single procedural f
 
 ## 🛠️ Technical Focus
 
-- **C++**: OOP, templates, STL, file handling
-- **Object-Oriented Design**: layered architecture, separation of responsibilities
-- **Data Structures and Algorithms** *(currently studying)*
-- **Backend Engineering Fundamentals**
-- **Git and GitHub**
+| | |
+|---|---|
+| **Language** | C++ (OOP, templates, STL, file handling) |
+| **Design** | Layered architecture, separation of responsibilities |
+| **Learning** | Data Structures & Algorithms |
+| **Tools** | Git, GitHub, Visual Studio |
 
 ---
 
 ## 🌱 Currently
 
-- Studying **Data Structures in C++** and building practice projects
-- Moving from file-based storage toward databases and automated testing
+- 🔧 Implementing **Linked List** and **Stack** from scratch in C++
+- 🗄️ Next step for the Banking System: replace file storage with **SQLite**
+- 🧪 Learning unit testing so I can test the Core layer properly
 
 ---
 
-## 📫 Connect
+## 📫 Let's connect
+
+I'm looking for **internship opportunities in C++ / Backend development**.
+If you're hiring or want to talk code, I'd love to hear from you.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mahmoudelsherif-dev/">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" height="40">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;
   <a href="https://github.com/xrodex">
-    <img src="https://cdn.simpleicons.org/github/8B949E" alt="GitHub" width="40" height="40">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
