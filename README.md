@@ -45,7 +45,7 @@ A console-based banking application in C++ that started as a single procedural f
 
 - **C++**: OOP, templates, STL, file handling
 - **Object-Oriented Design**: layered architecture, separation of responsibilities
-- **Data Structures and Algorithms**
+- **Data Structures and Algorithms** *(currently studying)*
 - **Backend Engineering Fundamentals**
 - **Git and GitHub**
 
@@ -53,7 +53,7 @@ A console-based banking application in C++ that started as a single procedural f
 
 ## 🌱 Currently
 
-- Strengthening problem solving and data structures
+- Studying **Data Structures in C++** and building practice projects
 - Moving from file-based storage toward databases and automated testing
 
 ---
