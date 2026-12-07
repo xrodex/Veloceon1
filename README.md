@@ -60,4 +60,4 @@ A console-based banking application in C++ that started as a single procedural f
 
 ## 📫 Connect
 
-- LinkedIn: [replace-with-your-profile-link](https://www.linkedin.com/in/replace-with-your-profile)
+- LinkedIn: [replace-with-your-profile-link](https://www.linkedin.com/in/mahmoudelsherif-dev/)
