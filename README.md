@@ -41,6 +41,26 @@ v4  Permissions, logs, PIN lock, daily limits
 ```
 
 ### ✨ What it does
+### 🖥️ Real output
+
+```text
++==============================================================+
+|                        BANKING SYSTEM                        |
++--------------------------------------------------------------+
+|                        MINI STATEMENT                        |
++--------------------------------------------------------------+
+| User : admin                 Date : 6/12/2026                |
++==============================================================+
+
++------------+----------+----------+------------+--------------+
+| Date       | Time     | Type     |     Amount |      Balance |
++------------+----------+----------+------------+--------------+
+| 6/12/2026  | 18:24:33 | Withdraw |      40.00 |      5410.00 |
+| 6/12/2026  | 18:24:33 | Deposit  |     250.00 |      5450.00 |
++------------+----------+----------+------------+--------------+
+
+  Current Balance : $5410.00
+```
 
 | Area | Highlights |
 |---|---|
@@ -53,7 +73,7 @@ v4  Permissions, logs, PIN lock, daily limits
 ### 🧠 Design decisions
 
 - **Why bitmask permissions?** One integer stores all of a user's access rights, and checking a permission is a single bitwise operation. It's compact, fast, and easy to extend.
-- **Why layers?** The UI never touches files directly. Changing the storage later (file → database) only affects the Core layer.
+- **Why layers?** Most screens call the Core classes and never touch files. The ATM screen still reads and writes its own files, and moving that into Core is on my roadmap before switching to SQLite.
 - **Why template-based input validation?** One reusable validator for int, double and string instead of copy-pasted checks on every screen.
 
 👉 [View the project](https://github.com/xrodex/Bank-Management-System-CPP)
