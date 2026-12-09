@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Mahmoud EL-Sherif 👋</h1>
+<h1 align="center">Hi, I'm Mahmoud EL Sherif 👋</h1>
 
 <p align="center">
   <b>Software Engineering Student · C++ · Backend</b>
@@ -105,7 +105,7 @@ I'm looking for **internship opportunities in C++ / Backend development**.
 If you're hiring or want to talk code, I'd love to hear from you.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mahmoudelsherif-dev/">
+  <a href="https://www.linkedin.com/in/melsheref/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   &nbsp;
