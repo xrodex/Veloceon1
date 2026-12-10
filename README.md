@@ -24,7 +24,6 @@ A console-based banking application in C++ with **36 classes** across `Lib`, `Co
 
 <p align="center">
   <a href="https://github.com/xrodex/Bank-Management-System-CPP">
-    <img src="https://raw.githubusercontent.com/xrodex/Bank-Management-System-CPP/main/docs/project-infographic.png" alt="Banking System overview" width="520">
   </a>
 </p>
 
