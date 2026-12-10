@@ -104,11 +104,11 @@ I'm looking for **internship opportunities in C++ / Backend development**.
 If you're hiring or want to talk code, I'd love to hear from you.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/melsheref/">
+  <a href="https://www.linkedin.com/in/elsherifdev/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   &nbsp;
-  <a href="https://github.com/xrodex">
+  <a href="https://github.com/elsherifdev">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
 </p>
